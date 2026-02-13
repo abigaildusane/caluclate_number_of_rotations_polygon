@@ -1,0 +1,12 @@
+import math
+
+def rotation_angles(n):
+    if n < 3:
+        return "A polygon must have at least 3 sides."
+    
+    angles = [(360 / n) * k for k in range(n)]
+    return angles
+
+# Example usage
+n = int(input("Enter number of sides: "))
+print("Rotation angles (degrees):", rotation_angles(n))
